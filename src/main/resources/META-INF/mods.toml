@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="survivormod"
+version="1.1.0"
+displayName="Survivor Mod"
+description='''Adds the Survivor mob (10 hearts) with player model/hitbox, 6 random skins, TaCZ pistols/shotguns/SMGs/rifles, village patrol and guard AI, mutual hostility with zombies and pillagers, 10% chance to be hostile to players, food-and-ammo trading (1-4 offers), custom death drops (5% ammo, 6% food), and balanced spawning (4% Overworld, always in villages up to 5, 2% in structures).'''
+
+[[dependencies.survivormod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.survivormod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.survivormod]]
+    modId="tacz"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
